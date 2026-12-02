@@ -1,5 +1,16 @@
 # langchain-cachly
 
+> **cachly today:** cachly is a shared team memory for AI coding tools, connected over MCP. "Explain it once. Every AI knows it." It works with Claude Code, Cursor, GitHub Copilot, Windsurf, Cline, Zed, Codex CLI, Gemini CLI, Google Antigravity, Grok Build and JetBrains IDEs, and there is an Obsidian plugin. Set it up with:
+>
+> ```bash
+> npx @cachly-dev/mcp-server@latest autopilot
+> ```
+>
+> More at [cachly.dev](https://cachly.dev/?utm_source=github&utm_medium=repo&utm_campaign=cachly-langchain).
+>
+> **This repository:** a community-maintained Python client. It provides a LangChain semantic cache (CachlySemanticCache) that stores and looks up LLM answers through the cachly semantic cache service. The shared team memory itself is set up through the command above, not through this client.
+> By default, no generative AI model reads or rewrites your lessons. A small ranking model in the EU only scores them.
+
 > **Cachly semantic cache for LangChain** — fleet-wide LLM response caching by meaning, not by exact string match. Zero extra dependencies.
 
 [![PyPI](https://img.shields.io/pypi/v/langchain-cachly?color=blue&logo=pypi)](https://pypi.org/project/langchain-cachly/)
