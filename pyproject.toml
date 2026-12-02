@@ -5,11 +5,11 @@ build-backend = "hatchling.build"
 [project]
 name = "langchain-cachly"
 version = "0.1.0"
-description = "Cachly semantic cache integration for LangChain — pgvector-backed, zero dependencies, fleet-wide cache hits"
+description = "Community-maintained cachly integration for LangChain. cachly is shared team memory for AI coding tools: https://cachly.dev"
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Cachly", email = "hello@cachly.dev" }]
-keywords = ["langchain", "cache", "semantic", "llm", "ai", "pgvector", "cachly"]
+keywords = ["cachly", "langchain", "llm", "ai-agents"]
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
